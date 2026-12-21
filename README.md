@@ -1,10 +1,6 @@
 # SparkSQL Exercise — The Simpsons Dataset
 
 - **Notebook:** [`SparkSQL_Training.ipynb`](SparkSQL_Training.ipynb)
-- **Dataset:** The Simpsons Dataset from Kaggle (CSV files are excluded from this repository)
-- **Environment:** macOS, JDK 21 (Amazon Corretto 21.0.11), Python 3.13.0, PySpark 4.3.0, Jupyter Notebook 7.7.0
-
-> SparkSession initialization and the three starter example queries are included in `SparkSQL_Training.ipynb`.
 
 ---
 
